@@ -1,0 +1,53 @@
+*{margin: 0; padding: 0;  box-sizing: border-box;}
+
+
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+   margin-top: 300px;
+}
+.lorange{background-color: orange;
+    width: 200px;
+    height: 200px;}
+
+.orange{background-color: chocolate;
+    width: 200px;
+    height: 200px;}
+
+.red{background-color: red;
+    width: 200px;
+    height: 200px;}
+
+.granate{background-color:darkred;
+    width: 200px;
+    height: 200px;}
+
+.purple{background-color:darkorchid;
+    width: 200px;
+    height: 200px;}
+
+.dpurple{background-color: purple;
+    width: 200px;
+    height: 200px;}
+
+
+
+.links{ display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 67px;}
+
+.v{color: yellowgreen;
+    margin-right: 40px;}
+.v:hover{color: red;}
+.v:visited{color: purple;} 
+
+.e{color: yellowgreen;
+    margin-right: 40px;}
+.e:hover{color: red;}
+.e:visited{color: purple;} 
+
+.s{color: yellowgreen;}
+.s:hover{color: red;}
+.s:visited{color: purple;} 
