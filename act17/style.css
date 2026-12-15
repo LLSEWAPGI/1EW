@@ -1,0 +1,35 @@
+*{background-color: rgb(197, 164, 219);text-align: center;}
+
+.logo{width: 100px;height: 100px;}
+.or{font-size:  60px;color: white;border-style: solid;
+    width: 600px;height: 80px;text-align: center;margin: 0 auto;}
+.h2{border-style: solid;border-color: white;
+    background-color:white;width:1880px;
+     height: 40px;padding: 25px;margin: 0 auto;}
+.h3{color: white;}
+.A1{background-color: white;padding: 20px;color: blueviolet;}
+
+
+.img1{width: 900px;height: 900px;}
+.texth{color: blueviolet;}
+.ol{color: purple;}
+.homet{color: white;border-style: solid;width: 800px; margin: 0 auto;}
+
+
+  .texto2{border-style: solid;border-color: white;width: 1000px;margin: 0 auto;}
+.bio1{color: white; text-align: left;padding-left: 30px ;}
+.name{text-align: left;color: blueviolet;}
+.date{text-align: left;color: blueviolet;}
+.história{text-align: left;color: blueviolet;}
+.movie{width: 260px;}
+.serie1{width: 267px;}
+.serie2{width: 265px;}
+footer{border-style: solid;border-color: white;background-color: white;width: 1880px;}
+.shop{color: blueviolet;padding-left: 60px;}
+
+    
+.contenedor{border-style: solid;border-color: white; width: 1500px; height: 1100px;margin: 0 auto;}
+.song{margin-left: 30px;float: left;}
+.img{width: 300px;}
+
+
